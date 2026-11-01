@@ -65,6 +65,10 @@ NCT07740057,2026-08-01 09:05:50.863730,,New  Study  Added,,
 NCT07766980,2026-09-01 12:23:26.593732,,New  Study  Added,,
 NCT07787689,2026-09-01 12:23:26.593732,,New  Study  Added,,
 NCT07821125,2026-10-01 14:15:51.017706,,New  Study  Added,,
+NCT07856329,2026-11-01 14:04:15.067810,,New  Study  Added,,
+NCT07879989,2026-11-01 14:04:15.067810,,New  Study  Added,,
+NCT07890883,2026-11-01 14:04:15.067810,,New  Study  Added,,
+NCT07892196,2026-11-01 14:04:15.067810,,New  Study  Added,,
 NCT00005574,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Org Study Id,000083,83
 NCT00720161,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-28,2024-06-17
 NCT00799266,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2008-001252-52, 2008",2008-001252-52
@@ -73,6 +77,12 @@ NCT01247207,2026-04-01 08:15:57.024034,2026-03-01 07:33:13.464479,Overall Status
 NCT01247207,2026-04-01 08:15:57.024034,2026-03-01 07:33:13.464479,Primary Completion Date,2026-02-10,2025-04-30
 NCT01247207,2026-04-01 08:15:57.024034,2026-03-01 07:33:13.464479,Completion Date,2026-02-10,2025-04-30
 NCT01247207,2026-04-01 08:15:57.024034,2026-03-01 07:33:13.464479,Last Update Post Date,2026-03-09,2025-04-17
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Terminated,Completed
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Has Results,True,False
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Outcome Measure,Number of Participants With Treatment-emergent Adverse Events (TEAEs),"Number of Participants With Adverse Events, Number of Participants With Laboratory Parameters Abnormalities, Number of Participants With Abnormal Physical Findings"
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Enrollment Count,265.0,270.0
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Start Date,2010-11-22,2010-11-30
+NCT01247207,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-08,2026-03-09
 NCT01350154,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Lead Sponsor Name,"Copenhagen University Hospital, Rigshospitalet","Rigshospitalet, Denmark"
 NCT01396239,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Secondary Id,07-2484,Jul-84
 NCT01451281,2025-09-01 07:20:22.089753,2025-08-01 07:26:41.414466,Brief Summary,"Background:
@@ -171,12 +181,15 @@ NCT03368742,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Last Update Po
 NCT03368742,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Post Date,2026-06-02,2026-05-08
 NCT03368742,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-07,2026-06-02
 NCT03368742,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-10,2026-07-07
+NCT03368742,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2026-11-30,2026-10-15
+NCT03368742,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2026-11-30,2026-10-15
+NCT03368742,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-15,2026-08-10
 NCT03373968,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Overall Status,Recruiting,Active Not Recruiting
 NCT03400852,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2017-004139-35, 2017",2017-004139-35
 NCT03508947,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Lead Sponsor Name,"Wave Life Sciences USA, Inc.",Wave Life Sciences Ltd.
 NCT03532542,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2017-004625-32, 2017",2017-004625-32
 NCT03648827,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2019-001767-67, 2019",2019-001767-67
-NCT03655223,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Minimum Age Months,0.0333333333333333,0.033333333
+NCT03655223,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Minimum Age Months,0.03333333333333333,0.033333333
 NCT03655223,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Maximum Age Months,1.0333333333333334,1.033333333
 NCT03655223,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Overall Status,Active Not Recruiting,Enrolling By Invitation
 NCT03655223,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Primary Completion Date,2026-11-30,2025-11-30
@@ -234,6 +247,8 @@ Subjects will complete trial assessments at Screening; Day 1; Months 3, 6, 9, 12
 All deramiocel infusions will be conducted in an outpatient setting at the investigative site on Day 1 and Months 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, and 57. Subjects will be observed in the outpatient setting for at least two hours post infusion and then discharged the same day, if medically cleared by the site Investigator."
 NCT04428476,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Completion Date,2027-03-01,2026-05-01
 NCT04428476,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-22,2025-11-03
+NCT04433234,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2031-01-31,2027-01-31
+NCT04433234,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-06,2025-09-19
 NCT04587908,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Overall Status,Completed,Active Not Recruiting
 NCT04587908,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Primary Completion Date,2026-06-18,2027-05-01
 NCT04587908,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Completion Date,2026-06-18,2027-05-01
@@ -253,6 +268,7 @@ NCT04626674,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Po
 NCT04632940,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Lead Sponsor Name,Kyntra Bio,FibroGen
 NCT04708314,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Last Update Post Date,2026-04-03,2021-05-17
 NCT04768062,2026-04-01 08:15:57.024034,2026-03-01 07:33:13.464479,Overall Status,Unknown,Active Not Recruiting
+NCT04768062,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Active Not Recruiting,Unknown
 NCT04906460,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Brief Summary,"This is a Phase 1b/2 open-label study to evaluate the safety, tolerability, pharmacokinetic (PK), pharmacodynamic (PD), and clinical effects of intravenous (IV) WVE-N531 in patients with Duchenne muscular dystrophy (DMD). To participate in the study, patients must have a documented mutation of the DMD gene that is amenable to exon 53 skipping intervention. This study has 3 parts, Part A, Part B, including Part B Extension Arm, and Part C. Part A is completed. Part B is completed. Following completion of Part B, all patients elected to continue to receive study drug in the optional Part B open-label Extension Arm. Part C has been added to the study and will enroll new patients.","This is a Phase 1b/2 open-label study to evaluate the safety, tolerability, pharmacokinetic (PK), pharmacodynamic (PD), and clinical effects of intravenous (IV) WVE-N531 in patients with Duchenne muscular dystrophy (DMD). To participate in the study, patients must have a documented mutation of the DMD gene that is amenable to exon 53 skipping intervention. This study has 2 parts, Part A and Part B. Part A is completed. Part B is completed. Following completion of Part B, all patients have elected to continue to receive study drug in an optional open-label extension arm."
 NCT04906460,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Primary Outcome Measure,"Part A: Safety: Proportion of patients with adverse events (AEs), Part B: Pharmacodynamics: Dystrophin level (% normal dystrophin) as assessed by Western blot of muscle tissue following multiple doses of WVE-N531, Part C: Pharmacodynamics: Change from baseline dystrophin level (% normal dystrophin) as assessed by a validated assay analysis in muscle tissue following multiple doses of WVE-N531",Pharmacodynamics: Dystrophin level (% normal dystrophin) as assessed by Western blot of muscle tissue following multiple doses of WVE-N531
 NCT04906460,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Secondary Outcome Measure,"Part A: Pharmacokinetics: Concentration of WVE-N531 in muscle tissue, Part A: Pharmacodynamics: Dystrophin level (% normal dystrophin) as assessed by Western blot of muscle tissue following multiple doses of WVE-N531, Part B: North Star Ambulatory Assessment (NSAA) (Version 2.0), including time to stand and a timed 10-meter walk/run, with a range of 0 to 34 where higher scores indicate better outcome., Part B: Performance of the Upper Limb (PUL) (Version 2.0) with a range of 0 to 64 where higher scores indicate a better outcome., Part B: Stride Velocity 95th Centile (SV95C)/upper limb outcome (non-ambulatory patients), Part C: North Star Ambulatory Assessment (NSAA) (Version 2.0), including time to stand and a timed 10-meter walk/run, with a range of 0 to 34 where higher scores indicate better outcome., Part C: Performance of the Upper Limb (PUL) (Version 2.0) with a range of 0 to 64 where higher scores indicate a better outcome., Part C: Stride Velocity 95th Centile (SV95C)/upper limb outcome (non-ambulatory patients)","North Star Ambulatory Assessment (NSAA) (Version 2.0), including time to stand and a timed 10-meter walk/run, with a range of 0 to 34 where higher scores indicate better outcome., Performance of the Upper Limb (PUL) (Version 2.0) with a range of 0 to 64 where higher scores indicate a better outcome., Stride Velocity 95th Centile (SV95C)/upper limb outcome (non-ambulatory patients)"
@@ -261,6 +277,10 @@ NCT04906460,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Minimum Age Mo
 NCT04906460,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Enrollment Count,26.0,11.0
 NCT04906460,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Overall Status,Recruiting,Active Not Recruiting
 NCT04906460,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Lead Sponsor Name,"Wave Life Sciences USA, Inc.",Wave Life Sciences Ltd.
+NCT04906460,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Active Not Recruiting,Recruiting
+NCT04906460,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Enrollment Count,25.0,26.0
+NCT04906460,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2026-10-01,2026-06-27
+NCT04906460,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-19,2025-12-15
 NCT04972604,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Overall Status,Completed,Recruiting
 NCT04972604,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Enrollment Count,240.0,5000.0
 NCT04972604,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Primary Completion Date,2025-12-12,2031-07-09
@@ -268,6 +288,10 @@ NCT04972604,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Completion Dat
 NCT04972604,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-24,2024-08-20
 NCT05016908,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Overall Status,Unknown,Recruiting
 NCT05016908,2025-12-01 07:23:31.834092,2025-11-01 07:17:18.276233,Overall Status,Recruiting,Unknown
+NCT05016908,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Active Not Recruiting,Recruiting
+NCT05016908,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2026-12-01,2026-11-01
+NCT05016908,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-29,2025-11-24
+NCT05019625,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-29,2025-11-24
 NCT05066633,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Overall Status,Unknown,Recruiting
 NCT05096221,2025-08-01 07:26:41.414466,2025-07-01 07:21:37.005046,Secondary Outcome Measure,"Part 1: Quantity of Delandistrogene Moxeparvovec Dystrophin Protein Expression at Week 12 as Measured by Western Blot Adjusted by Muscle Content, Part 1: Change From Baseline in Time to Rise From the Floor at Week 52, Part 1: Change From Baseline in Time to Complete 10 Meter Walk/Run (10MWR) at Week 52, Part 1: Change From Baseline in Time to Complete 100 Meter Walk/Run (100MWR) at Week 52, Part 1: Change From Baseline in the Timed Stair Ascend 4 Steps Test at Week 52, Part 1: Change From Baseline in Stride Velocity 95th Centile (SV95C) at Week 52, Part 1: Change From Baseline in Patient-Reported Outcomes Measurement Information System (PROMIS) Score in Mobility to Week 52, Part 1: Change From Baseline in PROMIS Score in Upper Extremity Function to Week 52, Part 1: Number of Skills Gained or Improved at Week 52 as Measured by the NSAA, Parts 1 and 2: Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs), Parts 1 and 2: Number of Participants With Adverse Events of Special Interest (AESI)","Part 1: Quantity of Delandistrogene Moxeparvovec Dystrophin Protein Expression at Week 12 as Measured by Western Blot Adjusted by Muscle Content, Part 1: Change From Baseline in Time to Rise From the Floor at Week 52, Part 1: Change From Baseline in Time to Complete 10 Meter Walk/Run (10MWR) at Week 52, Part 1: Change From Baseline in Time to Complete 100 Meter Walk/Run (100MWR) at Week 52, Part 1: Change From Baseline in the Timed Stair Ascend 4 Steps Test at Week 52, Part 1: Change From Baseline in Stride Velocity 95th Centile (SV95C) at Week 52, Part 1: Change From Baseline in Patient-Reported Outcomes Measurement Information System (PROMIS) Score in Mobility to Week 52, Part 1: Change From Baseline in PROMIS Score in Upper Extremity Function to Week 52, Part 1: Number of Skills Gained or Improved at Week 52 as Measured by the NSAA, Part 1: Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs), Part 1: Number of Participants With Adverse Events of Special Interest (AESI)"
 NCT05096221,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2019-003374-91, 2019",2019-003374-91
@@ -294,6 +318,18 @@ NCT05166109,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Po
 NCT05185622,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Has Results,True,False
 NCT05185622,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Primary Outcome Measure,"Number of Participants With Any Adverse Events as Assessed by Common Terminology Criteria for Adverse Events Version 4.03 (CTCAE v4.03), Number of Participants With Drug Related Adverse Events as Assessed by Common Terminology Criteria for Adverse Events Version 4.03 (CTCAE v4.03), Number of Participants With Severe Adverse Events as Assessed by Common Terminology Criteria for Adverse Events Version 4.03 (CTCAE v4.03), Number of Participants With Serious Adverse Events as Assessed by Common Terminology Criteria for Adverse Events Version 4.03 (CTCAE v4.03), Number of Participants With Adverse Events as Assessed by Common Terminology Criteria for Adverse Events Version 4.03 (CTCAE v4.03) Leading to Study Treatment Discontinuation, Change in Height (Absolute) From Baseline to Week 12, Change in Height (Percentile) From Baseline to Week 12, Change in Height (Z-score) From Baseline to Week 12, Change in Weight (Absolute) From Baseline to Week 12, Change in Weight (Percentile) From Baseline to Week 12, Change in Weight (Z-score) From Baseline to Week 12, Change in Body Mass Index (BMI) (Absolute) From Baseline to Week 12, Change in Body Mass Index (BMI) (Percentile) From Baseline to Week 12, Change in Body Mass Index (BMI) (Z-score) From Baseline to Week 12, Change in Diastolic Blood Pressure, Change in Systolic Blood Pressure, Number of Participants With Treatment Emergent Cushingoid Features, Number of Participants With Clinically Significant Treatment-emergent Abnormal Clinical Laboratory Test Result, Categorical Analysis of QTcF at Week 12, Number of Eyes With Cataract, Number of Eyes With Glaucoma","Change in Body Mass Index (BMI) from baseline to Week 12, Change in Body Mass Index (BMI) z-score from baseline to Week 12, Change in Weight from baseline to each of the scheduled on treatment and post-treatment assessment time points, Change in Height from baseline to Week 12, Change in Height z score from baseline to Week 12, Change in sitting blood pressure from baseline to each of the scheduled on-treatment and post-treatment assessment time points, Change in heart rate from baseline to each of the scheduled on-treatment and post-treatment assessment time points, Change in respiratory rate from baseline to each of the scheduled on-treatment and post-treatment assessment time points, Change in body temperature from baseline to each of the scheduled on-treatment and post-treatment assessment time points, Number of participants with Cushingoid features, Number of participants with abnormal blood laboratory test results, Number of participants with abnormal urine laboratory test results, Number of participants with abnormal ECGs, Number of participants with Glaucoma, Number of participants with Cataracts, Number of Participants with Adverse Events as Assessed by Common Terminology Criteria for Adverse Events version 4.03 (CTCAE v4.03)"
 NCT05185622,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Secondary Outcome Measure,"Pre-dose and Post-dose Plasma Concentration Measurements of Vamorolone at Day 1 and Week 2, Descriptive Statistics of PK Parameters - Tmax, Descriptive Statistics of PK Parameters - Cmax, Descriptive Statistics of PK Parameters in Subjects Aged 2 to 4 Years - AUC 0-6, Descriptive Statistics of PK Parameters in Subjects Aged 7 to 18 Years - AUC 0-inf","Area under the Curve infinity (AUCinf) following oral administration, Change in morning cortisol concentration from baseline to Week 12, Change in fasting serum concentration of glucose from baseline to Week 12, Change in fasting serum concentration of insulin from baseline to Week 12, Change in serum concentration of hemoglobin A1c (HbA1c) from baseline to Week 12"
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Completed,Active Not Recruiting
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Brief Summary,"This project will assess the vascular responsiveness in leg muscles of boys with Duchenne muscular dystrophy (DMD) to one single dose of tadalafil, a common vasodilator drug, using non-invasive techniques (MRI or Doppler ultrasound). These findings will provide proof of concept for a subsequent intervention study to demonstrate efficacy of longer-term tadalafil to counter sympathetic vasoconstriction and slow disease progression in DMD.","This project will assess the vascular responsiveness in leg muscles of boys with Duchenne muscular dystrophy (DMD) to one single dose of tadalafil, a common vasodilator drug, using non-invasive techniques (MRI or Doppler ultrasound) and exercise testing. These findings will provide proof of concept for a subsequent intervention study to demonstrate efficacy of longer-term tadalafil to counter sympathetic vasoconstriction and slow disease progression in DMD. It will also inform whether a group of patients do not respond to the drug."
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Has Results,True,False
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Intervention Type,Drug,"Drug, Drug"
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Intervention Name,Tadalafil,"Tadalafil, Tadalafil"
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Outcome Measure,Percent Change in Post-contractile BOLD Signal Relative to Resting Condition,"Change in post-contractile BOLD response after tadalafil dosing, Change in post-exercise hyperemia after tadalafil dosing"
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Minimum Age,6 Years,7 Years
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Minimum Age Months,72.0,84.0
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Enrollment Count,12.0,25.0
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2024-04-16,2025-09-05
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2025-09-08,2025-09-05
+NCT05195775,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-27,2025-02-27
 NCT05249361,2026-01-01 07:23:50.780214,2025-12-01 07:23:31.834092,Overall Status,Unknown,Recruiting
 NCT05257473,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Primary Completion Date,2026-08-01,2026-05-01
 NCT05257473,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Completion Date,2026-08-01,2026-05-01
@@ -301,6 +337,9 @@ NCT05257473,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Po
 NCT05257473,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Primary Completion Date,2026-09-30,2026-08-01
 NCT05257473,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Completion Date,2026-09-30,2026-08-01
 NCT05257473,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-03,2026-06-10
+NCT05257473,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Completed,Active Not Recruiting
+NCT05257473,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Enrollment Count,59.0,80.0
+NCT05257473,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-30,2026-09-03
 NCT05280730,2025-09-01 07:20:22.089753,2025-08-01 07:26:41.414466,Overall Status,Completed,Recruiting
 NCT05280730,2025-09-01 07:20:22.089753,2025-08-01 07:26:41.414466,Enrollment Count,50.0,90.0
 NCT05291091,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Brief Summary,"A study of sevasemten (EDG-5506) in Becker muscular dystrophy (known as CANYON) and pivotal cohort (known as GRAND CANYON). The EDG-5506-201 CANYON study was expanded to include an additional 120 adult participants in a cohort called GRAND CANYON, that is a multicenter, randomized, double-blind, placebo-controlled study to evaluate the safety and efficacy of sevasemten in adults with Becker.
@@ -324,6 +363,10 @@ NCT05412394,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Completion Dat
 NCT05412394,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-14,2025-08-13
 NCT05429372,2025-11-01 07:17:18.276233,2025-10-01 07:19:32.349441,Overall Status,Terminated,Active Not Recruiting
 NCT05464446,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Lead Sponsor Name,Lokman Hekim University,Lokman Hekim Üniversitesi
+NCT05514249,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Completed,Unknown
+NCT05514249,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2022-10-12,2023-09-01
+NCT05514249,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2022-10-12,2023-09-01
+NCT05514249,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-20,2022-09-01
 NCT05524883,2025-08-01 07:26:41.414466,2025-07-01 07:21:37.005046,Secondary Id,"2023-510351-31-00, ITA 362546 (model PA-000798)",2023-510351-31-00
 NCT05524883,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Brief Summary,"The primary purpose of this study is to evaluate the safety, tolerability, and dystrophin protein levels in muscle tissue following multiple intravenous (IV) doses of DYNE-251 in participants with Duchenne muscular dystrophy (DMD) amenable to exon 51 skipping.
 The study consists of 3 periods: a multiple-ascending dose (MAD) / placebo-controlled period (24 weeks), an open-label period (24 weeks) and a long-term extension (LTE) period (288 weeks).","The primary purpose of this study is to evaluate the safety, tolerability, and dystrophin protein levels in muscle tissue following multiple intravenous (IV) doses of DYNE-251 in participants with Duchenne muscular dystrophy (DMD) amenable to exon 51 skipping.
@@ -452,6 +495,8 @@ NCT06138639,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Po
 NCT06138639,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-08,2026-06-22
 NCT06147414,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Condition,"Invasive PreNatal Diagnosis in a Context of Family History of Single-gene Disorders, Including, Sickle Cell Disease, Cystic Fibrosis, Fragile X Syndrome, Proximal Spinal Muscular Atrophy, Myotonic Dystrophy, Muscular Dystrophy, Duchenne, Muscular Dystrophy, Becker, Neurofibromatosis-Noonan Syndrome, Huntington Disease, Hemophilia A, Hemophilia B, MODY2 Diabetes, X-Linked Hydrocephalus, Autosomal Recessive Polycystic Kidney Disease","Invasive PreNatal Diagnosis in a Context of Family History of Single-gene Disorders, Including, Sickle Cell Disease, Cystic Fibrosis, Fragile X Syndrome, Proximal Spinal Muscular Atrophy, Myotonic Dystrophy, Muscular Dystrophy, Duchenne, Muscular Dystrophy, Becker, Neurofibromatosis-Noonan Syndrome, Huntington Disease, Hemophilia a, Hemophilia B, MODY2 Diabetes, X-Linked Hydrocephalus, Autosomal Recessive Polycystic Kidney Disease"
 NCT06147414,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Last Update Post Date,2026-04-23,2026-01-15
+NCT06147414,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2028-06-01,2027-05-01
+NCT06147414,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-21,2026-04-23
 NCT06241950,2025-12-01 07:23:31.834092,2025-11-01 07:17:18.276233,Overall Status,Terminated,Enrolling By Invitation
 NCT06241950,2025-12-01 07:23:31.834092,2025-11-01 07:17:18.276233,Enrollment Count,5.0,6.0
 NCT06244082,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Completion Date,2027-04-30,2027-07-31
@@ -462,6 +507,8 @@ NCT06270719,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Brief Summary,
 NCT06270719,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Primary Outcome Measure,"Mean Change From Baseline in Time to Walk/Run 10 Meters (10MWR) (Calculated Velocity) at Month 12, Number of Participants Experiencing Acute Liver Injury (ALI)",Mean Change From Baseline in Time to Walk/Run 10 Meters (10MWR) (Calculated Velocity) at Month 12
 NCT06270719,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Secondary Outcome Measure,"Time to Rise From Floor (Supine to Stand), Loss of Ambulation (LOA), Performance of Upper Limb (PUL) Version 2.0 Entry Item A Score or Brooke Upper Extremity Scale Score, Patient-reported Outcomes Measurement Information (PROMIS) Domain Scores of Mobility, Upper Extremity, and Fatigue, Pulmonary Function as Measured by Forced Vital Capacity (FVC), Pulmonary Function as Measured by FVC Percent Predicted (FVC%p), Cardiac Function, Including Left Ventricular Ejection Fraction (LVEF), as Measured by Echocardiogram (ECHO) or Cardiac MRI (cMRI), Number of Participants Experiencing Serious ALI and Acute Liver Failure (ALF), Number of Participants Experiencing Complications Associated with ALI and ALF, Survival Time, Time to First Vertebral Body (Spine) Fracture","Time to Rise From Floor (Supine to Stand), Loss of Ambulation (LOA), Performance of Upper Limb (PUL) Version 2.0 Entry Item A Score, Patient-reported Outcomes Measurement Information (PROMIS) Domain Scores of Mobility, Upper Extremity and Fatigue, Pulmonary Function, as Measured by Forced Vital Capacity (FVC) (% Predicted), Cardiac Function, Including Left Ventricular Ejection Fraction (LVEF) as Measured by Echocardiogram (ECHO), Number of Participants Experiencing Treatment-emergent Adverse Events (TEAEs), Time to Walk/Run 10 Meters (Calculated Velocity)"
 NCT06270719,2026-06-01 12:36:46.620061,2026-05-01 09:01:11.670236,Last Update Post Date,2026-05-04,2025-12-02
+NCT06270719,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2028-12-31,2029-12-31
+NCT06270719,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-23,2026-05-04
 NCT06274983,2025-07-01 07:21:37.005046,2025-06-01 07:18:56.003730,Overall Status,Unknown,Active Not Recruiting
 NCT06274983,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Overall Status,Completed,Unknown
 NCT06274983,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Last Update Post Date,2026-04-20,2024-02-26
@@ -653,6 +700,10 @@ NCT06817382,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Po
 NCT06817382,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-28,2026-06-11
 NCT06817382,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Overall Status,Active Not Recruiting,Recruiting
 NCT06817382,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-16,2026-07-28
+NCT06817382,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-28,2026-09-16
+NCT06833489,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Start Date,2025-01-23,2025-03-01
+NCT06833489,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2026-12-01,2026-09-01
+NCT06833489,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-28,2025-02-18
 NCT06833931,2025-07-01 07:21:37.005046,2025-06-01 07:18:56.003730,Overall Status,Withdrawn,Suspended
 NCT06833931,2025-07-01 07:21:37.005046,2025-06-01 07:18:56.003730,Enrollment Count,0.0,16.0
 NCT06833931,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"U1111-1303-9370, 2023-508383-29-00, 2023","U1111-1303-9370, 2023-508383-29-00"
@@ -679,6 +730,10 @@ NCT06867107,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Enrollment Cou
 NCT06867107,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Primary Completion Date,2027-09-30,2026-08-30
 NCT06867107,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Completion Date,2027-09-30,2026-08-30
 NCT06867107,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-21,2026-04-23
+NCT06867107,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Brief Summary,"This is an open-label long-term safety and efficacy study of orally administered SAT-3247 in patients with DMD including those who previously participated in SAT-3247-CL-101.
+The study will assess the long-term safety, tolerability and potential efficacy of long-term dosing of orally administered SAT-3247 60 mg in a 5-days on/2-days off (i.e. weekday dosing) regimen in an open-label design through 11 months (Group A) or 12 months (Group B), respectively. The study will enroll up to 30 participants, including up to 5 who previously participated in the SAT-3247-CL-101 study.","This is an open-label long-term safety and efficacy study of orally administered SAT-3247 in patients with DMD that previously participated in SAT-3247-CL-101.
+The study will assess the long-term safety, tolerability and potential efficacy of long-term dosing of 60 mg of orally administered SAT-3247 in a 5-days on/2-days off (i.e. weekday dosing) regimen in an open-label design through 25 months- for a total of 24 months of treatment including the duration of the SAT-3247-CL-101 study. The study will enroll up to 30 participants including those that previously participated in the SAT-3247-CL-101 study."
+NCT06867107,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-13,2026-09-21
 NCT06868784,2025-10-01 07:19:32.349441,2025-09-01 07:20:22.089753,Lead Sponsor Name,Lokman Hekim University,Lokman Hekim Üniversitesi
 NCT06868784,2026-02-01 07:37:25.453478,2026-01-01 07:23:50.780214,Brief Title,Investigation of the Relationship Between Executive Functions and Occupational Performance of Children With Duchenne Muscular Dystrophy,Investigation of the Relationship Between Executive Functions and Occupational Performance of Children with Duchenne Muscular Dystrophy
 NCT06868784,2026-03-01 07:33:13.464479,2026-02-01 07:37:25.453478,Last Update Post Date,2026-02-23,2026-01-27
@@ -805,6 +860,7 @@ NCT07250737,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Minimum Age Mo
 NCT07250737,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Post Date,2026-06-29,2026-05-26
 NCT07250737,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-30,2026-06-29
 NCT07250737,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-09-01,2026-07-30
+NCT07250737,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-08,2026-09-01
 NCT07254988,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Overall Status,Terminated,Recruiting
 NCT07254988,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Enrollment Count,3.0,8.0
 NCT07254988,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Primary Completion Date,2025-12-01,2026-12-01
@@ -824,6 +880,7 @@ NCT07287189,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Completion Dat
 NCT07287189,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-14,2026-07-31
 NCT07287189,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Overall Status,Active Not Recruiting,Recruiting
 NCT07287189,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-10-01,2026-08-14
+NCT07287189,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-02,2026-10-01
 NCT07317063,2026-03-01 07:33:13.464479,2026-02-01 07:37:25.453478,Overall Status,Completed,Recruiting
 NCT07317063,2026-03-01 07:33:13.464479,2026-02-01 07:37:25.453478,Last Update Post Date,2026-02-13,2026-01-05
 NCT07332013,2026-03-01 07:33:13.464479,2026-02-01 07:37:25.453478,Start Date,2026-03-01,2026-01-01
@@ -841,11 +898,24 @@ NCT07347548,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Overall Status
 NCT07347548,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Primary Completion Date,2026-06-09,2026-06-01
 NCT07347548,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Completion Date,2026-06-09,2026-06-01
 NCT07347548,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-12,2026-04-09
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Brief Title,Self-Efficacy Enhancement Among Online Support Group of Primary Caregivers of Children With Neuro Muscular Dystrophy,Self-Efficacy Enhancement Using a Multicomponent Support Group for Caregivers of Children With DMD/SMA
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Active Not Recruiting,Not Yet Recruiting
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Intervention Name,Multicomponent Intervention,Multicomponent Support Group
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Maximum Age Months,216.0,0.0
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Std Age,"Child, Adult","Child, Adult, Older Adult"
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Enrollment Count,34.0,30.0
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Start Date,2026-08-15,2026-02-23
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Primary Completion Date,2026-11-20,2026-03-23
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Completion Date,2026-12-04,2026-05-23
+NCT07356063,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-09,2026-01-22
 NCT07378553,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Overall Status,Recruiting,Not Yet Recruiting
 NCT07378553,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Start Date,2026-03-03,2026-01-01
 NCT07378553,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Primary Completion Date,2029-03-03,2029-01-01
 NCT07378553,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Completion Date,2029-03-03,2029-01-01
 NCT07378553,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Post Date,2026-06-24,2026-01-30
+NCT07402122,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Recruiting,Not Yet Recruiting
+NCT07402122,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Start Date,2026-07-13,2026-04-01
+NCT07402122,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-08,2026-02-11
 NCT07415837,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Collaborator Name,Université d'Auvergne,"iGreD, Université Clermont Auvergne"
 NCT07423026,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Overall Status,Recruiting,Not Yet Recruiting
 NCT07423026,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Start Date,2026-06-24,2026-02-24
@@ -855,6 +925,7 @@ NCT07429240,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Overall Status
 NCT07429240,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Start Date,2026-04-24,2026-03-01
 NCT07429240,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Last Update Post Date,2026-04-30,2026-03-13
 NCT07429240,2026-07-01 10:42:02.701995,2026-06-01 12:36:46.620061,Last Update Post Date,2026-06-23,2026-04-30
+NCT07429240,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-21,2026-06-23
 NCT07437378,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-28,2026-02-27
 NCT07467187,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Overall Status,Recruiting,Not Yet Recruiting
 NCT07467187,2026-05-01 09:01:11.670236,2026-04-01 08:15:57.024034,Start Date,2026-04-13,2026-04-01
@@ -866,6 +937,9 @@ NCT07542314,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Start Date,202
 NCT07542314,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Primary Completion Date,2027-08-31,2027-03-31
 NCT07542314,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Completion Date,2027-08-31,2027-03-31
 NCT07542314,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-27,2026-05-26
+NCT07542314,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Overall Status,Recruiting,Not Yet Recruiting
+NCT07542314,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Start Date,2026-10-30,2026-08-31
+NCT07542314,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-06,2026-08-27
 NCT07573631,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Start Date,2026-04-20,2026-04-01
 NCT07573631,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-24,2026-05-14
 NCT07587242,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-13,2026-05-14
@@ -874,6 +948,7 @@ NCT07587242,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Start Date,202
 NCT07587242,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Last Update Post Date,2026-08-24,2026-07-13
 NCT07587242,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Start Date,2026-09-01,2026-08-01
 NCT07587242,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-29,2026-08-24
+NCT07587242,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-13,2026-09-29
 NCT07608432,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2025-524096-23-00, 2025",2025-524096-23-00
 NCT07674758,2026-08-01 09:05:50.863730,2026-07-01 10:42:02.701995,Last Update Post Date,2026-07-28,2026-06-30
 NCT07682129,2026-09-01 12:23:26.593732,2026-08-01 09:05:50.863730,Secondary Id,"2025-525124-10-00, U1111-1334-9287, 2025","2025-525124-10-00, U1111-1334-9287"
@@ -884,3 +959,6 @@ NCT07704099,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Start Date,202
 NCT07704099,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Primary Completion Date,2028-08-26,2029-07-17
 NCT07704099,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Completion Date,2028-09-23,2029-08-14
 NCT07704099,2026-10-01 14:15:51.017706,2026-09-01 12:23:26.593732,Last Update Post Date,2026-09-30,2026-08-10
+NCT07766980,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Intervention Type,Drug,Dietary Supplement
+NCT07766980,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Phase,Phase2,Na
+NCT07766980,2026-11-01 14:04:15.067810,2026-10-01 14:15:51.017706,Last Update Post Date,2026-10-08,2026-08-17
